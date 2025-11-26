@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Flutter Notes App
 
 Anggota Kelompok:
@@ -12,3 +13,6 @@ Teknologi yang Digunakan:
 - Dart - Bahasa pemrograman  
 - Provider - State management (implementasi utama)
 - BLoC - State management alternatif
+=======
+# flutter_note_app
+>>>>>>> a5891ac0eceebb6a9ed84a8a86cd319eaeb003bf
